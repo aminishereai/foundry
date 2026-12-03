@@ -172,3 +172,18 @@ FOUNDRY_CAPITAL = {
         "required": ["action"],
     },
 }
+
+
+FOUNDRY_SCORECARD = {
+    "name": "foundry_scorecard",
+    "description": (
+        "Show Foundry's evidence-based track record per tool: recorded "
+        "successes and failures from real dispatches and Critic verdicts. "
+        "Read-only, no LLM call."
+    ),
+    "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+    },
+}
