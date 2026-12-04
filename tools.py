@@ -102,3 +102,12 @@ def foundry_capital(args: dict, *, executive, **kwargs) -> str:
     except Exception as exc:  # noqa: BLE001
         return json.dumps({"status": "error", "stage": "handler", "error": str(exc)})
     return json.dumps(result)
+
+
+def foundry_scorecard(args: dict, *, executive, **kwargs) -> str:
+    """Read-only, no LLM call. Never raises."""
+    try:
+        result = executive.get_scorecard()
+    except Exception as exc:  # noqa: BLE001
+        return json.dumps({"status": "error", "stage": "handler", "error": str(exc)})
+    return json.dumps(result)
